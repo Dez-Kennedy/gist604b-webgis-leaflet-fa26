@@ -2,11 +2,11 @@
 
 **Student:** Dez Kennedy  
 **Course:** GIST 604B – Open Source GIS  
-**Module:** Module 6 – WebGIS & Full-Stack Orchestration
-**University of Arizona**
+**Module 6:** WebGIS & Full-Stack Orchestration  
+**University of Arizona**  
 
-# Project Description
-Repository for building an interactive web mapping application using HTML, CSS, JavaScript, and Leaflet. This project explores how spatial data is delivered, visualized, and interacted with through web browsers from the client side to the server side.
+# Project Description  
+This project demonstrates building an interactive web mapping application using HTML, CSS, JavaScript, and Leaflet. The project explores how spatial data is delivered, visualized, and interacted with through web browsers, from the client side to the server side.
 
 # Tools & Technologies
 - Leaflet
