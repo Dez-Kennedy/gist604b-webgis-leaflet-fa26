@@ -104,7 +104,7 @@ fetch('data/Douglas_County_Boundary.geojson')
 // Step 7: Load polygon data (Parks & Recreation)
 // ============================================
 
-fetch('data/Parks_&_Recreation.geojson')
+fetch('data/Parks.geojson')
   .then(res => res.json())
   .then(data => {
 
